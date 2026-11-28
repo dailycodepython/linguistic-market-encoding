@@ -91,7 +91,7 @@ To follow the principle of parsimony (Occam's razor), we also tested alternative
 
 ### Installation
 ```bash
-git clone https://github.com
+git clone /github.com](https://github.com/dailycodepython/
 cd linguistic-market-encoding
 pip install -r requirements.txt
 ```
