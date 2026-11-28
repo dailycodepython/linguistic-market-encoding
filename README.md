@@ -55,6 +55,7 @@ To follow the principle of parsimony (Occam's razor), we also tested alternative
 3. **Synthetic Bond / Barbell Profile:** Deploying an average of just **9.6%** of capital (leaving **90.4%** in risk-free cash) yields a **1.75 Calmar Ratio**—nearly double the passive equity benchmark (`0.89`)—making it ideal as a **Portable Alpha overlay**.
 
 ---
+<img width="1086" height="485" alt="image" src="https://github.com/user-attachments/assets/505270a4-8b26-4a63-9e25-1ce793140100" />
 
 ## 3. Final Strategy Specification
 
